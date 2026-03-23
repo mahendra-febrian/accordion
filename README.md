@@ -12,4 +12,4 @@ Open `index.html` in any browser to view the webpage.
 ## Usage
 Click on a question to expand its corresponding answer and collapse any previously opened section. This allows only one section to be open at a time, keeping the UI clean and organized.
 
-[Project Idea Source](https://roadmap.sh/full-stack)
+[Project Idea Source](https://roadmap.sh/projects/accordion)
