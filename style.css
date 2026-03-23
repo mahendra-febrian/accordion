@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* --- COPY THIS PART (1) --- */
+    /* || VARIBLES */
+    :root {
+    /* COLORS */
+    --ACC-COL: #1e1e1e;
+
+    /* BORDERS */
+    --ACC-BORDER: 2px solid var(--ACC-COL);
+    --ACC-BORDER-RADIUS: 10px;
+
+    /* MARGINS */
+    --ACC-MARGIN: 5px;
+
+    /* PADDINGS */
+    --ACC-PADDING: 10px;
+    }
+/* --- END OF COPY THIS PART (1) --- */
+
+/* || BLOCKS */
+html {
+  font-size: 0.9rem;
+}
+
+body {
+  border-radius: var(--ACC-BORDER-RADIUS);
+  border: var(--ACC-BORDER);
+  color: var(--ACC-COL);
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 400;
+  margin: 3px;
+  min-height: 100vh;
+  padding-inline: 5.5rem;
+}
+
+/* --- COPY THIS PART (2)--- */
+    /* BLOCKS */
+    .accordion .questions {
+    background: black;
+    border-radius: var(--ACC-BORDER-RADIUS);
+    color: white;
+    margin: var(--ACC-MARGIN);
+    padding: var(--ACC-PADDING);
+    }
+
+    .answers {
+    border-radius: var(--ACC-BORDER-RADIUS);
+    border: var(--ACC-BORDER);
+    display: none;
+    margin: var(--ACC-MARGIN);
+    padding: var(--ACC-PADDING);
+    }
+
+    /* ELEMENTS */
+    .accordion__h2 {
+        font-weight: 500;
+        margin-bottom: 0;
+    }
+    
+    .accordion__p {
+        margin-top: 0;
+    }
+
+    /* MODIFIERS */
+    .accordion .answers-selected {
+        display: block;
+    }
+/* --- END OF COPY THIS PART (2) --- */
